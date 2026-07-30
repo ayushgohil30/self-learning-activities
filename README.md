@@ -1,6 +1,6 @@
 # self-learning-activities
 
-# 🛡️ Cyber Security Essentials
+# 🎣 Phishing Attacks: Understanding and Preventing Online Scams
 ### Self-Learning Activity – Operating Systems
 
 **Course:** Complete UNIX & LINUX OS Fundamentals Training  
@@ -8,206 +8,200 @@
 
 ---
 
-# Cyber Security Essentials
+# Phishing Attacks: Understanding and Preventing Online Scams
 
 ## Introduction
 
-Cyber Security is the practice of protecting computers, networks, software, and data from cyber threats such as hacking, malware, phishing, ransomware, and unauthorized access. As technology becomes an essential part of everyday life, cybersecurity has become increasingly important for individuals, organizations, and governments.
+Phishing is one of the most common cyber attacks used by hackers to steal sensitive information such as usernames, passwords, bank details, and personal data. Attackers disguise themselves as trusted organizations and trick users into revealing confidential information through emails, messages, or fake websites.
 
-The main objective of cybersecurity is to maintain the confidentiality, integrity, and availability of information while reducing security risks.
-
----
-
-## What is Cyber Security?
-
-Cyber Security is a collection of technologies, processes, and best practices used to protect digital systems from cyber attacks.
-
-It helps organizations:
-
-- Protect sensitive information
-- Prevent unauthorized access
-- Detect cyber threats
-- Recover from attacks
-- Ensure business continuity
+As digital communication continues to grow, understanding phishing attacks has become essential for individuals and organizations to stay secure online.
 
 ---
 
-## Core Principles of Cyber Security (CIA Triad)
+## What is Phishing?
 
-### 🔒 Confidentiality
-Only authorized users should have access to information.
+Phishing is a cyber attack where attackers impersonate legitimate entities to deceive users into sharing sensitive information or downloading malicious software.
+
+The goal of phishing attacks is to:
+
+- Steal login credentials
+- Access financial information
+- Install malware on devices
+- Gain unauthorized access to systems
+
+---
+
+## How Phishing Works
+
+A typical phishing attack follows these steps:
+
+1. The attacker creates a fake email or website.
+2. The victim receives a message that appears legitimate.
+3. The victim clicks a malicious link.
+4. The victim enters sensitive information.
+5. The attacker collects the data and misuses it.
+
+---
+
+# Types of Phishing Attacks
+
+## Email Phishing
+
+Attackers send fake emails pretending to be banks, social media platforms, or companies.
 
 **Example:**
-- Password protection
-- Encryption
-- Multi-Factor Authentication (MFA)
+An email claims that your bank account will be locked unless you verify your details.
 
 ---
 
-### ✔ Integrity
+## Spear Phishing
 
-Ensures that data is not modified or tampered with.
+A targeted phishing attack aimed at a specific person or organization.
 
 **Example:**
-- Digital signatures
-- Hashing
-- Access control
+An employee receives an email appearing to come from their manager requesting confidential information.
 
 ---
 
-### 🌐 Availability
+## Smishing
 
-Ensures systems and data are available whenever needed.
+Phishing conducted through SMS messages.
 
 **Example:**
-- Data backups
-- Cloud storage
-- Disaster recovery
+A text message claims you have won a prize and asks you to click a link.
 
 ---
 
-# Common Cyber Threats
+## Vishing
 
-## Malware
-Malicious software designed to damage or steal data.
+Phishing conducted through phone calls.
 
-Examples:
-- Virus
-- Worm
-- Trojan Horse
-- Spyware
+**Example:**
+A scammer pretends to be a bank representative and asks for account details.
 
 ---
 
-## Phishing
+# Signs of a Phishing Attack
 
-Fake emails or websites designed to steal passwords or financial information.
-
----
-
-## Ransomware
-
-A type of malware that encrypts files and demands payment to recover them.
-
----
-
-## Denial of Service (DoS)
-
-An attack that overloads a server, making it unavailable to users.
+- Unexpected emails requesting urgent action
+- Poor grammar and spelling mistakes
+- Suspicious links
+- Requests for passwords or banking information
+- Unknown attachments
+- Generic greetings such as "Dear Customer"
 
 ---
 
-# Cyber Security Best Practices
-
-- Use strong passwords.
-- Enable Multi-Factor Authentication.
-- Update software regularly.
-- Install antivirus software.
-- Avoid suspicious emails and links.
-- Perform regular backups.
-- Encrypt sensitive information.
-- Use firewalls.
-
----
-
-# Real-Life Applications
-
-Cyber Security is widely used in many industries.
+# Real-Life Applications of Phishing Awareness
 
 ### Banking
 
-- Protects online banking transactions
-- Prevents fraud
-
-### Healthcare
-
-- Protects patient records
-- Secures hospital networks
+Protects customers from fraudulent transactions and account theft.
 
 ### Education
 
-- Protects student information
-- Secures online learning platforms
+Prevents theft of student and faculty credentials.
 
-### Government
+### Healthcare
 
-- Protects national infrastructure
-- Prevents cyber espionage
+Protects patient records and confidential medical information.
 
-### E-Commerce
+### Businesses
 
-- Secures online payments
-- Protects customer information
+Reduces the risk of data breaches and financial losses.
+
+### Government Organizations
+
+Protects sensitive national and citizen data.
+
+---
+
+# Prevention Methods
+
+To stay safe from phishing attacks:
+
+- Verify the sender's email address.
+- Avoid clicking suspicious links.
+- Enable Multi-Factor Authentication (MFA).
+- Use strong passwords.
+- Keep software updated.
+- Install antivirus software.
+- Report suspicious emails immediately.
+- Check website URLs carefully.
 
 ---
 
 # Example Scenario
 
-A company stores customer data on its server.
+A student receives an email claiming to be from their university.
 
-Without cybersecurity:
-- Hackers can steal customer information.
-- The company may suffer financial loss.
-- Customer trust decreases.
+The email states:
 
-With cybersecurity:
-- Data is encrypted.
-- Firewalls block attackers.
-- Multi-Factor Authentication protects user accounts.
-- Regular backups help recover lost data.
+"Your account will be suspended within 24 hours. Click here to verify your credentials."
 
----
+Without awareness:
+- The student clicks the link.
+- Enters login details.
+- The attacker steals the account.
 
-# Simple Cyber Security Diagram
-
-```
-                     Internet
-                         │
-                         ▼
-                 +----------------+
-                 |    Firewall    |
-                 +----------------+
-                         │
-        +----------------+----------------+
-        │                                 │
-        ▼                                 ▼
-   User Computer                    Company Server
-        │                                 │
-        └──────────────┬──────────────────┘
-                       ▼
-                Encrypted Database
-```
+With phishing awareness:
+- The student checks the sender's email.
+- Notices the suspicious URL.
+- Reports the email to the university.
+- Prevents the attack.
 
 ---
 
-# Importance of Cyber Security
+# Simple Diagram of a Phishing Attack
+
+```
+          Hacker
+             │
+             ▼
+     Fake Email/Message
+             │
+             ▼
+           Victim
+             │
+      Clicks Link
+             │
+             ▼
+       Fake Website
+             │
+             ▼
+   Credentials Stolen
+```
+
+---
+
+# Importance of Phishing Awareness
 
 - Protects personal information.
-- Prevents financial losses.
-- Maintains business continuity.
-- Builds customer trust.
-- Protects intellectual property.
-- Prevents cyber attacks.
-- Supports safe online communication.
-- Ensures legal and regulatory compliance.
+- Prevents identity theft.
+- Reduces financial fraud.
+- Improves cybersecurity awareness.
+- Protects organizations from data breaches.
+- Prevents unauthorized access.
+- Enhances online safety.
+- Builds a secure digital environment.
 
 ---
 
 # Conclusion
 
-Cyber Security has become an essential part of modern technology. As cyber attacks continue to increase, individuals and organizations must adopt strong security practices to protect valuable information. Understanding cybersecurity fundamentals helps users recognize threats, secure their devices, and contribute to a safer digital environment.
+Phishing attacks continue to be one of the most successful cyber threats because they target human behavior rather than technical vulnerabilities. Cybercriminals use fake emails, messages, and websites to trick users into revealing sensitive information.
 
-By implementing best practices such as strong passwords, encryption, regular software updates, and user awareness, organizations can significantly reduce cyber risks and ensure the confidentiality, integrity, and availability of their systems.
+By learning how phishing attacks work and following security best practices such as verifying links, enabling Multi-Factor Authentication, and staying alert to suspicious communications, individuals and organizations can significantly reduce the risk of becoming victims. Awareness and education remain the strongest defenses against phishing attacks.
 
 ---
 
 ## References
 
 - Infosys Springboard
-- Linux Foundation
 - OWASP
 - NIST Cybersecurity Framework
 - Cisco Networking Academy
+- Cybersecurity and Infrastructure Security Agency (CISA)
 
 ---
 
@@ -219,4 +213,5 @@ By implementing best practices such as strong passwords, encryption, regular sof
 
 **Activity:** Self-Learning Article
 
-**College:** Shah and Anchor College
+**Topic:** Phishing Attacks: Understanding and Preventing Online Scams
+
